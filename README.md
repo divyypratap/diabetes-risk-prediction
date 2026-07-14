@@ -39,4 +39,4 @@ Developed a robust classification model to predict diabetes risk using comprehen
 
 Author: **Divyy Pratap /Data Analyst**
 
-LinkedIn: [Connect](https://www.linkedin.com/in/divyy-pratap/)
+
